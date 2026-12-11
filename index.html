@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | Campus events</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a class="brand" href="#home">Campus<span>Connect</span></a>
+            <div class="nav-links">
+                <a href="#events">Explore</a>
+                <a href="#saved">My Events (<span id="saved-count">0</span>)</a>
+            </div>
+        </nav>
+    </header>
+    <main id="home">
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">MIT MANIPAL / STUDENT LIFE</p>
+                <h1>Make the most of<br>your campus.</h1>
+                <p>Discover workshops, competitions and campus experiences. Find something you love and plan your next event.</p>
+                <a class="button" href="#events">Explore events →</a>
+            </div>
+        </section>
+        <section class="container section" id="events">
+            <p class="eyebrow">WHAT'S ON</p>
+            <h2>Upcoming events</h2>
+            <div class="filters">
+                <div><label for="search">Search events</label><input id="search" type="search" placeholder="Search by event name"></div>
+                <div><label for="category">Category</label><select id="category"><option value="All">All Events</option><option>Technical</option><option>Cultural</option><option>Sports</option><option>Workshops</option></select></div>
+            </div>
+            <p id="result-count" class="muted" aria-live="polite"></p>
+            <div id="event-list" class="grid"></div>
+        </section>
+        <section class="saved-section" id="saved">
+            <div class="container section">
+                <p class="eyebrow">YOUR SHORTLIST</p>
+                <h2>My Events</h2>
+                <div id="saved-list" class="grid"></div>
+            </div>
+        </section>
+        <section class="container section" id="registration">
+            <div class="registration-box">
+                <h2>Demo registration</h2>
+                <p class="muted">Try registering for an event.</p>
+                <form id="registration-form" autocomplete="off">
+                    <label for="student-name">Student name</label>
+                    <input id="student-name" required maxlength="100" placeholder="Your name">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required placeholder="you@example.com">
+                    <label for="selected-event">Selected event</label>
+                    <select id="selected-event" required><option value="">Choose an event</option></select>
+                    <button class="button" type="submit">Register (demo)</button>
+                </form>
+                <p id="confirmation" role="status"></p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
